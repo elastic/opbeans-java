@@ -2,7 +2,7 @@
 
 #Build application stage
 #We need maven.
-FROM maven:3.10.0-eclipse-temurin-27
+FROM maven:3.10.2-eclipse-temurin-27
 WORKDIR /usr/src/java-app
 
 #build the application
